@@ -1,0 +1,14 @@
+{
+  "name": "nexustrade-pro-v3",
+  "version": "3.0.0",
+  "description": "NexusTrade Pro v3 - Scalping Bot 15min Binance Spot",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "axios": "^1.6.0",
+    "node-telegram-bot-api": "^0.64.0",
+    "node-cron": "^3.0.3"
+  }
+}
